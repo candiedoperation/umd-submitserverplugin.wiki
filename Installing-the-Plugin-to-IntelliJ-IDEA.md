@@ -9,3 +9,9 @@
 ![image](https://github.com/candiedoperation/umd-submitserverplugin/assets/47198395/56b4d1e6-b8bc-4173-b089-b92094c6fa01)
 
 5. You've sucessfully installed the plugin. If you need help with using this plugin, check out the video at [https://www.youtube.com/watch?v=_sftfxee4Z8](https://www.youtube.com/watch?v=_sftfxee4Z8).
+
+
+<br/>
+
+© Copyright 2024  Atheesh Thirumalairajan  
+This project is not affiliated with the University of Maryland
